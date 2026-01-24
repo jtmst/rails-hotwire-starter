@@ -2,7 +2,7 @@
 
 Real-time messaging demo with Turbo Streams broadcasting.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/ijldEy?referralCode=DjWkIY&utm_medium=integration&utm_source=template&utm_campaign=generic)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/rails-8-hotwire?referralCode=DjWkIY)
 
 ## What's Inside
 
