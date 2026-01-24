@@ -1,0 +1,11 @@
+<div class="w-full max-w-2xl mx-auto">
+  <h1 class="text-3xl font-bold mb-8">Messages</h1>
+
+  <%= render "form", message: @message %>
+
+  <%= turbo_stream_from "messages" %>
+
+  <div id="messages" class="mt-8 space-y-4">
+    <%= render @messages %>
+  </div>
+</div>

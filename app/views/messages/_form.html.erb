@@ -1,0 +1,6 @@
+<%= form_with model: message do |form| %>
+  <div class="mb-4">
+    <%= form.text_area :body, rows: 3, placeholder: "Message", class: "w-full p-2 border rounded" %>
+  </div>
+  <%= form.submit "Send", class: "px-4 py-2 bg-blue-600 text-white rounded cursor-pointer" %>
+<% end %>

@@ -1,0 +1,4 @@
+<div id="<%= dom_id message %>" class="p-3 border-b">
+  <p><%= message.body %></p>
+  <p class="text-sm text-gray-500"><%= time_ago_in_words(message.created_at) %> ago</p>
+</div>
